@@ -22,5 +22,9 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     
     # menjadikan dashboard sebagai halaman utama (beranda)
-    path('',views.dashboard, name='dashboard'),
+    path('', views.dashboard, name='dashboard'),
+    
+    path('products/', views.product_list, name='product_list'),
+    path('products/add/', views.product_create, name='product_create'),
+    path('pos/', views.pos_system, name='pos')
 ]
